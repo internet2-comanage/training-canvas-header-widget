@@ -4,8 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Result Page</title>
+    <!-- Include the generated JavaScript file -->
+    <script src="config.php"></script>
+    <script src="script.js"></script>
+    <!-- Link to your external CSS file -->
     <link rel="stylesheet" href="styles.css">
-    <script>
+    <!--<script>
         // Function to get URL parameters
         function getParameterByName(name, url) {
             if (!url) url = window.location.href;
@@ -26,23 +30,23 @@
             document.getElementById('param1').textContent = 'Parameter 1: ' + param1;
             document.getElementById('param2').textContent = 'Parameter 2: ' + param2;
         });
-    </script>
+    </script>-->
 </head>
 <body>
     <h1>Result Page - New</h1>
     <!--<h2 id="param1"></h2>-->
-    <!--<p id="param2"></p>-->
+    <p id="topic"></p>
 
 <!--<a href="/courses/77">HOME</a> > <a href="/courses/77/pages/course-home#modules">Workshop Modules</a> > <span id="param2"></span>Workshop Day 2-->
 
 
     
-<!--<div class="cvt-module-banner">-->
+<!--<div class="cvt-module-banner">
   <div class="cvt-module-banner__top"><a href="/courses/77">HOME</a> > <a href="/courses/77/pages/course-home#modules">Workshop Modules</a> > <span id="param2"></span></div>
   <div class="cvt-module-banner__bottom">
-    <h2 class="cvt-module-banner__title" id="param1"></h2>
+    <h2 class="cvt-module-banner__title" id="customId"></h2>
   </div>
-<!--</div>-->
+</div>-->
 
 
 
@@ -53,16 +57,16 @@
             <p>Content goes here...</p>
         </div>
         <div class="hwid-column">
-            <h2>TOPIC</h2>
-            <p>1. Install COmanage Registry</p>
-        </div>
-        <div class="hwid-column">
             <h2>TYPE</h2>
             <p>Hands-on Exercise</p>
         </div>
         <div class="hwid-column">
             <h2>USE CASE</h2>
             <p>Enterprise</p>
+        </div>
+        <div class="hwid-column">
+            <h2>TOPIC</h2>
+            <p id=topic>1. Install COmanage Registry</p>
         </div>
     </div>
 </body>
