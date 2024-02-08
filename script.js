@@ -1,3 +1,12 @@
+// Dynamic iFrame height for canvas-header-widget
+// Adjust iframe height based on content
+function adjustIframeHeight() {
+    var iframe = document.getElementById('adj-height');
+    if (iframe) {
+        iframe.style.height = iframe.contentWindow.document.body.scrollHeight + 'px';
+    }
+}
+
 // ---------------------------------------------
 // Function to get URL parameters
 // ---------------------------------------------
