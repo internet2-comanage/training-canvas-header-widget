@@ -14,17 +14,11 @@ body {
 .hwid-container {
     display: flex;
     flex-wrap: wrap;
+    margin: 3rem 0;
+    padding: 1rem;
     /*justify-content: space-between;
     padding: 10px;*/
 }
-
-/*.hwid-column {
-    flex: 1;
-    margin: 10px;
-    padding: 15px;
-    border: 1px solid #ddd;
-    background-color: #f9f9f9;
-}*/
 
 /*.hwid-column */
 .hwid-title-column,
@@ -35,27 +29,19 @@ body {
     box-sizing: border-box; /* Include padding in width calculation */
 }
 
+/* used for the left column */
 .hwid-title-column {
     /*flex-basis: 100%;  Initial width of 100% for the first column */
     flex:1;
 }
 
+/* used for the right column */
 .hwid-wayfinding-col {
     flex-basis: 60%;
     text-align: right;
 }
 
 @media (max-width: 769px) {
-    /*.hwid-container {
-        flex-direction: column; /* Stack columns on small screens
-    }
-    .column {
-        flex: 100%;
-        margin: 10px 0;
-    }
-    .hwid-column {
-        flex-basis: calc(30% - 20px); /* 30% width minus margins 
-    }*/
     .hwid-title-column,
     .hwid-wayfinding-col {
         flex-basis: 100%;
