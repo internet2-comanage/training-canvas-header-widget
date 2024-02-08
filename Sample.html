@@ -8,14 +8,20 @@
     <!-- Link to external CSS file -->
     <link rel="stylesheet" href="pagestyle.css">
 
-    <!-- Include the generated JavaScript file -->
-    <script src="pagescript.js"></script>
+    <!-- Include the generated JavaScript file
+    <script src="pagescript.js"></script>-->
+
+<!--    <script type="text/javascript">    
+    // Call the function when the iframe content has loaded
+    window.onload = adjustIframeHeight;
+</script>-->
+
 </head>
 
 <body>
 
-<div class="iframe-container">
-    <iframe id="adj-height" src="https://github.internet2.edu/pages/InCommon-Training/canvas-header-widget/index.html?page=r1.1"></iframe>
+<div style="display: inline-block;">
+    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 400px;" src="https://github.internet2.edu/pages/InCommon-Training/canvas-header-widget/index.html?page=r1.1"></iframe>
 </div>
 
 
@@ -26,6 +32,7 @@
     <p>We have prepared a Workshop Reference Document (below) that you can use to record important information that you will need throughout the workshop. It contains sections that correspond to your resources.</p>
 
 </div>
+
 
 
 </body>

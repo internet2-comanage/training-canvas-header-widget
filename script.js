@@ -77,7 +77,6 @@ function replaceUsecaseValue(value) {
     return value;
 }
 
-
 // Substitute topic and param2 with values from the external configurations
 course = replaceCourseValue(course);
 baseURL = baseURL + course[1]; 
