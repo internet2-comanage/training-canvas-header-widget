@@ -77,19 +77,9 @@ function replaceUsecaseValue(value) {
     return value;
 }
 
-// ---------------------------------------------
-// Use the API to refresh the parent window when a link is clicked
-// ---------------------------------------------
-// Inside the iframe (child frame)
-function refreshParentWindow() {
-    // Send a message to the parent window requesting a refresh
-    parent.postMessage({ action: 'refresh' }, '*');
-}
-
 // Substitute topic and param2 with values from the external configurations
 course = replaceCourseValue(course);
 baseURL = baseURL + course[1]; 
-console.log("printing " + baseURL);
 
 type = replaceTypeValue(type);
 var topicObj = replaceTopicValue(topic);
@@ -101,25 +91,22 @@ usecase = replaceUsecaseValue(usecase);
 // ---------------------------------------------
 document.addEventListener('DOMContentLoaded', function () {
     // HOME LINK
-    var homeLink = document.getElementById('courseHome');
+    /*var homeLink = document.getElementById('courseHome');
     homeLink.textContent = course[0];
-    homeLink.href = baseURL; 
+    homeLink.href = baseURL;*/
 
     // TOPIC LINK
-    if (topic !== null && topic !== undefined) {
+   if (topic !== null && topic !== undefined) {
         document.getElementById('topic').textContent = topicObj['name'];
+        /*
         // TOPIC MODULE LINK
         document.getElementById('moduleHome').textContent = 'TOPIC MODULE HOME';
         document.getElementById('moduleHome').href = topicObj['moduleURL'];
         // TOPIC EXERCISE LINK
         document.getElementById('exerciseHome').textContent = 'TOPIC EXERCISE HOME';
         document.getElementById('exerciseHome').href = topicObj['exerciseURL'];
+        */
     };
-
-    // TOPIC MODULE LINK
-
-
-    // TOPIC EXERCISE LINK
 
     if (type !== null && type !== undefined) {document.getElementById('type').textContent = type[1]};
     if (usecase !== null && usecase !== undefined) {document.getElementById('usecase').textContent = usecase};
