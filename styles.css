@@ -7,28 +7,67 @@ body {
     box-sizing: border-box;
 }
 
+.cvt-module-banner__top a {
+    color: var(--cvt-white);
+}
+
 .hwid-container {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
-    padding: 10px;
+    /*justify-content: space-between;
+    padding: 10px;*/
 }
 
-.hwid-column {
+/*.hwid-column {
     flex: 1;
     margin: 10px;
     padding: 15px;
     border: 1px solid #ddd;
     background-color: #f9f9f9;
+}*/
+
+/*.hwid-column */
+.hwid-title-column,
+.hwid-wayfinding-col {
+    /*flex-grow: 1;
+    margin: 10px; ADD ME BACK? */
+    padding: 0px;
+    box-sizing: border-box; /* Include padding in width calculation */
 }
 
-@media (max-width: 768px) {
+.hwid-title-column {
+    /*flex-basis: 100%;  Initial width of 100% for the first column */
+    flex:1;
+}
+
+.hwid-wayfinding-col {
+    flex-basis: 30%;
+    text-align: right;
+}
+
+@media (max-width: 769px) {
+    /*.hwid-container {
+        flex-direction: column; /* Stack columns on small screens
+    }
     .column {
         flex: 100%;
         margin: 10px 0;
     }
+    .hwid-column {
+        flex-basis: calc(30% - 20px); /* 30% width minus margins 
+    }*/
+    .hwid-title-column,
+    .hwid-wayfinding-col {
+        flex-basis: 100%;
+    }
 }
 
+.cvt-module-banner__below {
+    background: var(--cvt-blue-lt);
+    color: var(--cvt-black);
+    padding: 0.5rem 1rem;
+    text-align: right;
+}
 
 
 

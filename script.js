@@ -1,25 +1,6 @@
-        // Function to get URL parameters
-        function getParameterByName(name, url) {
-            if (!url) url = window.location.href;
-            name = name.replace(/[\[\]]/g, '\\$&');
-            var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
-                results = regex.exec(url);
-            if (!results) return null;
-            if (!results[2]) return '';
-            return decodeURIComponent(results[2].replace(/\+/g, ' '));
-        }
-
-        // Get values from URL parameters
-        var param1 = getParameterByName('param1');
-        var param2 = getParameterByName('param2');
-
-        // Display values on the page
-        document.addEventListener('DOMContentLoaded', function () {
-            document.getElementById('param1').textContent = 'Parameter 1: ' + param1;
-            document.getElementById('param2').textContent = 'Parameter 2: ' + param2;
-        });
-/*
+// ---------------------------------------------
 // Function to get URL parameters
+// ---------------------------------------------
 function getParameterByName(name, url) {
     if (!url) url = window.location.href;
     name = name.replace(/[\[\]]/g, '\\$&');
@@ -31,38 +12,107 @@ function getParameterByName(name, url) {
 }
 
 // Get values from URL parameters
-var topic = getParameterByName('topic');
-var param1 = getParameterByName('param1');
-var param2 = getParameterByName('param2');
+var pageIndex = getParameterByName('page');
+var baseURL = 'https://internet2.instructure.com';
 
+// ---------------------------------------------
+// Define functions to set the header values from the page array
+// ---------------------------------------------
+function replacePageValue(value) {
+    console.log(value);
+    if (pageValue.hasOwnProperty(value)) {
+        console.log('YES');
+        var resultobj = pageValue[value];
+        console.log('returned value: ' + resultobj)
+        return resultobj
+    }
+    console.log('NO');
+    return value;
+}
+
+var pageObj = replacePageValue(pageIndex);
+
+var course = pageObj['course'];
+var topic = pageObj['topic'];
+var type = pageObj['type'];
+var usecase = pageObj['usecase'];
+var pageTitle = pageObj['title'];
+
+console.log(pageObj);
+
+// ---------------------------------------------
 // Define functions to replace values based on the configuration
+// ---------------------------------------------
 function replaceTopicValue(value) {
-    if (topicConfig.hasOwnProperty(value)) {
-        return topicConfig[value];
+    if (topicValues.hasOwnProperty(value)) {
+        var topicObj = topicValues[value];
+        var returnTopicObj = {name:'name',url: baseURL+'link'};
+        console.log(topicObj);
+        returnTopicObj['name'] = topicObj['name'];
+
+        // Set the URL based on the type - 1=module URL; 2=exercise URL
+        if (type[0]='module') {returnTopicObj['url'] = baseURL + topicObj['moduleURL']} else {returnTopicObj['url'] = baseURL + resultArray['exerciseURL']};
+
+        console.log(returnTopicObj);
+        return returnTopicObj;
     }
     return value;
 }
 
-function replaceParam2Value(value) {
-    if (param2Config.hasOwnProperty(value)) {
-        return param2Config[value];
+function replaceTypeValue(value) {
+    if (typeValues.hasOwnProperty(value)) {
+        return typeValues[value];
+    }
+    return value;
+}
+
+function replaceUsecaseValue(value) {
+    if (usecaseValues.hasOwnProperty(value)) {
+        return usecaseValues[value]
+    }
+    return value;
+}
+
+function replaceCourseValue(value) {
+    console.log('in replaceCourseValue. Value ='+ value)
+    if (courseValues.hasOwnProperty(value)) {
+        var resultArray = courseValues[value];
+        return resultArray
     }
     return value;
 }
 
 // Substitute topic and param2 with values from the external configurations
-topic = replaceTopicValue(topic);
-// param1 = replaceParam2Value(param1);
+course = replaceCourseValue(course);
+baseURL = baseURL + course[1]; 
+console.log("printing " + baseURL);
+
+type = replaceTypeValue(type);
+var topicObj = replaceTopicValue(topic);
+usecase = replaceUsecaseValue(usecase);
 // param2 = replaceParam2Value(param2);
 
+// ---------------------------------------------
 // Display values on the page
+// ---------------------------------------------
 document.addEventListener('DOMContentLoaded', function () {
-    // Use id='customId' for an anchor tag (link)
-    var linkElement = document.getElementById('customId');
-    linkElement.textContent = 'Parameter 1: ' + topic;
-    linkElement.href = 'https://example.com'; // Replace with your desired link
-    document.getElementById('topic').textContent = 'Topic: ' + topic;
-    document.getElementById('param1').textContent = 'Parameter 1: ' + param1;
-    document.getElementById('param2').textContent = 'Parameter 2: ' + param2;
+    // HOME LINK
+    var homeLink = document.getElementById('courseHome');
+    homeLink.textContent = course[0];
+    homeLink.href = course[1]; 
+
+    // TOPIC LINK
+    if (topic !== null && topic !== undefined) {
+        document.getElementById('topic').textContent = topicObj['name']
+        document.getElementById('topic').href = topicObj['url']
+    };
+
+    // MODULE LINK
+
+
+    //EXERCISE LINK
+
+    if (type !== null && type !== undefined) {document.getElementById('type').textContent = type[1]};
+    if (usecase !== null && usecase !== undefined) {document.getElementById('usecase').textContent = usecase};
+    if (pageTitle !== null && pageTitle !== undefined) {document.getElementById('title').textContent = pageTitle};
 });
-*/
