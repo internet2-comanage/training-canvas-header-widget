@@ -77,6 +77,15 @@ function replaceUsecaseValue(value) {
     return value;
 }
 
+// ---------------------------------------------
+// Use the API to refresh the parent window when a link is clicked
+// ---------------------------------------------
+// Inside the iframe (child frame)
+function refreshParentWindow() {
+    // Send a message to the parent window requesting a refresh
+    parent.postMessage({ action: 'refresh' }, '*');
+}
+
 // Substitute topic and param2 with values from the external configurations
 course = replaceCourseValue(course);
 baseURL = baseURL + course[1]; 
