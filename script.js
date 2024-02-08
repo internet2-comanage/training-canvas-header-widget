@@ -43,18 +43,29 @@ console.log(pageObj);
 // ---------------------------------------------
 // Define functions to replace values based on the configuration
 // ---------------------------------------------
+function replaceCourseValue(value) {
+    console.log('in replaceCourseValue. Value ='+ value)
+    if (courseValues.hasOwnProperty(value)) {
+        var resultArray = courseValues[value];
+        return resultArray
+    }
+    return value;
+}
+
 function replaceTopicValue(value) {
     if (topicValues.hasOwnProperty(value)) {
         var topicObj = topicValues[value];
         var returnTopicObj = {name:'name',url: baseURL+'link'};
-        console.log(topicObj);
         returnTopicObj['name'] = topicObj['name'];
 
         // Set the URL based on the type - 1=module URL; 2=exercise URL
-        if (type[0]='module') {returnTopicObj['url'] = baseURL + topicObj['moduleURL']} else {returnTopicObj['url'] = baseURL + resultArray['exerciseURL']};
+        //if (type[0]='module') {returnTopicObj['url'] = baseURL + topicObj['moduleURL']} else {returnTopicObj['url'] = baseURL + resultArray['exerciseURL']};
+
+        topicObj['moduleURL'] =baseURL + topicObj['moduleURL'];
+        topicObj['exerciseURL']= baseURL + topicObj['exerciseURL'];
 
         console.log(returnTopicObj);
-        return returnTopicObj;
+        return topicObj;
     }
     return value;
 }
@@ -73,14 +84,6 @@ function replaceUsecaseValue(value) {
     return value;
 }
 
-function replaceCourseValue(value) {
-    console.log('in replaceCourseValue. Value ='+ value)
-    if (courseValues.hasOwnProperty(value)) {
-        var resultArray = courseValues[value];
-        return resultArray
-    }
-    return value;
-}
 
 // Substitute topic and param2 with values from the external configurations
 course = replaceCourseValue(course);
@@ -99,18 +102,23 @@ document.addEventListener('DOMContentLoaded', function () {
     // HOME LINK
     var homeLink = document.getElementById('courseHome');
     homeLink.textContent = course[0];
-    homeLink.href = course[1]; 
+    homeLink.href = baseURL; 
 
     // TOPIC LINK
     if (topic !== null && topic !== undefined) {
-        document.getElementById('topic').textContent = topicObj['name']
-        document.getElementById('topic').href = topicObj['url']
+        document.getElementById('topic').textContent = topicObj['name'];
+        // TOPIC MODULE LINK
+        document.getElementById('moduleHome').textContent = 'TOPIC MODULE HOME';
+        document.getElementById('moduleHome').href = topicObj['moduleURL'];
+        // TOPIC EXERCISE LINK
+        document.getElementById('exerciseHome').textContent = 'TOPIC EXERCISE HOME';
+        document.getElementById('exerciseHome').href = topicObj['exerciseURL'];
     };
 
-    // MODULE LINK
+    // TOPIC MODULE LINK
 
 
-    //EXERCISE LINK
+    // TOPIC EXERCISE LINK
 
     if (type !== null && type !== undefined) {document.getElementById('type').textContent = type[1]};
     if (usecase !== null && usecase !== undefined) {document.getElementById('usecase').textContent = usecase};
