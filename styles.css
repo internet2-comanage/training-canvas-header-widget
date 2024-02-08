@@ -53,25 +53,6 @@ body {
     text-align: right;
 }
 
-/* iFrame container styling
------------------------------------------ */
-/* Apply a specific class to the div around the iframe */
-.iframe-container {
-    position: relative;
-    width: 100%; /* Set the width of the container */
-    height: 0;   /* This will be determined by the padding-bottom percentage */
-    padding-bottom: 56.25%; /* 16:9 aspect ratio for responsive scaling */
-    overflow: hidden;
-}
-
-/* Style the iframe itself */
-.iframe-container iframe {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    border: none; /* Remove iframe border */
-}
-
 /* Define color variables
 ----------------------------------------- */
 :root {

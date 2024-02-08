@@ -1,12 +1,3 @@
-// Dynamic iFrame height for canvas-header-widget
-// Adjust iframe height based on content
-function adjustIframeHeight() {
-    var iframe = document.getElementById('adj-height');
-    if (iframe) {
-        iframe.style.height = iframe.contentWindow.document.body.scrollHeight + 'px';
-    }
-}
-
 // ---------------------------------------------
 // Function to get URL parameters
 // ---------------------------------------------
@@ -28,14 +19,10 @@ var baseURL = 'https://internet2.instructure.com';
 // Define functions to set the header values from the page array
 // ---------------------------------------------
 function replacePageValue(value) {
-    console.log(value);
     if (pageValue.hasOwnProperty(value)) {
-        console.log('YES');
         var resultobj = pageValue[value];
-        console.log('returned value: ' + resultobj)
         return resultobj
     }
-    console.log('NO');
     return value;
 }
 
@@ -47,13 +34,11 @@ var type = pageObj['type'];
 var usecase = pageObj['usecase'];
 var pageTitle = pageObj['title'];
 
-console.log(pageObj);
 
 // ---------------------------------------------
 // Define functions to replace values based on the configuration
 // ---------------------------------------------
 function replaceCourseValue(value) {
-    console.log('in replaceCourseValue. Value ='+ value)
     if (courseValues.hasOwnProperty(value)) {
         var resultArray = courseValues[value];
         return resultArray
@@ -73,7 +58,6 @@ function replaceTopicValue(value) {
         topicObj['moduleURL'] =baseURL + topicObj['moduleURL'];
         topicObj['exerciseURL']= baseURL + topicObj['exerciseURL'];
 
-        console.log(returnTopicObj);
         return topicObj;
     }
     return value;
