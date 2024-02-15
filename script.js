@@ -13,7 +13,7 @@ function getParameterByName(name, url) {
 
 // Get values from URL parameters
 var pageIndex = getParameterByName('page');
-var baseURL = 'https://internet2.instructure.com';
+//var baseURL = 'https://internet2.instructure.com';
 
 // ---------------------------------------------
 // Define functions to set the header values from the page array
@@ -69,7 +69,7 @@ function replaceUsecaseValue(value) {
 
 // Substitute topic and param2 with values from the external configurations
 course = replaceCourseValue(course);
-baseURL = baseURL + course['path']; 
+//baseURL = baseURL + course['path']; 
 
 type = replaceTypeValue(type);
 topic = replaceTopicValue(topic);
