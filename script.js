@@ -14,6 +14,7 @@ function getParameterByName(name, url) {
 // Get values from URL parameters
 var pageIndex = getParameterByName('page');
 //var baseURL = 'https://internet2.instructure.com';
+console.log(pageIndex);
 
 // ---------------------------------------------
 // Define functions to set the header values from the page array
@@ -33,6 +34,11 @@ var topic = pageObj['topic'];
 var type = pageObj['type'];
 var usecase = pageObj['usecase'];
 var pageTitle = pageObj['title'];
+console.log(course);
+console.log(topic);
+console.log(type);
+console.log(usecase);
+console.log(pageTitle);
 
 
 // ---------------------------------------------
@@ -75,7 +81,9 @@ type = replaceTypeValue(type);
 topic = replaceTopicValue(topic);
 usecase = replaceUsecaseValue(usecase);
 
-console.log(topic)
+console.log("TOPIC: ",topic);
+console.log("TYPE: ",type);
+console.log("USECASE: ",usecase);
 
 // ---------------------------------------------
 // Display values on the page
