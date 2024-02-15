@@ -5,8 +5,8 @@
 //var rcourse = '/courses/96'; // Match Blueprint
 
 var courseValues = {
-  'registry': ['HOME','/courses/77'],
-  'match': ['HOME','/courses/96'], 
+  'registry': {name: 'HOME', path: '/courses/77'},
+  'match': {name: 'HOME', path: '/courses/96'}, 
 
   // 2024-03March courses
   //'registry' : '/course/247', 

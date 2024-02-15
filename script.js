@@ -48,17 +48,7 @@ function replaceCourseValue(value) {
 
 function replaceTopicValue(value) {
     if (topicValues.hasOwnProperty(value)) {
-        var topicObj = topicValues[value];
-        var returnTopicObj = {name:'name',url: baseURL+'link'};
-        returnTopicObj['name'] = topicObj['name'];
-
-        // Set the URL based on the type - 1=module URL; 2=exercise URL
-        //if (type[0]='module') {returnTopicObj['url'] = baseURL + topicObj['moduleURL']} else {returnTopicObj['url'] = baseURL + resultArray['exerciseURL']};
-
-        topicObj['moduleURL'] =baseURL + topicObj['moduleURL'];
-        topicObj['exerciseURL']= baseURL + topicObj['exerciseURL'];
-
-        return topicObj;
+        return topicValues[value];
     }
     return value;
 }
@@ -79,12 +69,13 @@ function replaceUsecaseValue(value) {
 
 // Substitute topic and param2 with values from the external configurations
 course = replaceCourseValue(course);
-baseURL = baseURL + course[1]; 
+baseURL = baseURL + course['path']; 
 
 type = replaceTypeValue(type);
-var topicObj = replaceTopicValue(topic);
+topic = replaceTopicValue(topic);
 usecase = replaceUsecaseValue(usecase);
-// param2 = replaceParam2Value(param2);
+
+console.log(topic)
 
 // ---------------------------------------------
 // Display values on the page
@@ -97,18 +88,26 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // TOPIC LINK
    if (topic !== null && topic !== undefined) {
-        document.getElementById('topic').textContent = topicObj['name'];
+        //document.getElementById('topic').textContent = topicObj['name'];
         /*
         // TOPIC MODULE LINK
         document.getElementById('moduleHome').textContent = 'TOPIC MODULE HOME';
-        document.getElementById('moduleHome').href = topicObj['moduleURL'];
+        document.getElementById('moduleHome').href = topic['moduleURL'];
         // TOPIC EXERCISE LINK
         document.getElementById('exerciseHome').textContent = 'TOPIC EXERCISE HOME';
-        document.getElementById('exerciseHome').href = topicObj['exerciseURL'];
+        document.getElementById('exerciseHome').href = topic['exerciseURL'];
         */
+        // TOPIC WAYFINDING IMAGE
+        document.getElementById('topic').src = topic['wayfindingWt'];
+        document.getElementById('topic').alt = topic['alt'];
+        document.getElementById('topic').height = '20';
     };
 
-    if (type !== null && type !== undefined) {document.getElementById('type').textContent = type[1]};
+    if (type !== null && type !== undefined) {
+        document.getElementById('type').src = type['wayfinding'];
+        document.getElementById('type').alt = type['alt'];
+        document.getElementById('type').height = "20";
+    };
     if (usecase !== null && usecase !== undefined) {document.getElementById('usecase').textContent = usecase};
     if (pageTitle !== null && pageTitle !== undefined) {document.getElementById('title').textContent = pageTitle};
 });
