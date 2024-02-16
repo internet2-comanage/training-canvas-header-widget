@@ -50,7 +50,7 @@ body {
     background: var(--cvt-blue-lt);
     color: var(--cvt-black);
     padding: 0.5rem 1rem;
-    text-align: right;
+    /*text-align: right;*/
 }
 
 /* Define color variables

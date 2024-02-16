@@ -112,10 +112,14 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 
     if (type !== null && type !== undefined) {
-        document.getElementById('type').src = type['wayfinding'];
+        document.getElementById('type').src = type['wayfindingWt'];
         document.getElementById('type').alt = type['alt'];
         document.getElementById('type').height = "20";
     };
-    if (usecase !== null && usecase !== undefined) {document.getElementById('usecase').textContent = usecase};
+    if (usecase !== null && usecase !== undefined) {
+        document.getElementById('usecase').src = usecase['wayfinding']
+        document.getElementById('usecase').alt = usecase['alt'];
+        document.getElementById('usecase').height = "20";
+    };
     if (pageTitle !== null && pageTitle !== undefined) {document.getElementById('title').textContent = pageTitle};
 });
