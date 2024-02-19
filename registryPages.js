@@ -30,9 +30,10 @@ var typeValues = {
 var usecaseValues = {
     'e': {name: 'Enterprise', alt: 'Enterprise use case', wayfinding: 'wayfinding/Enterprise.png?raw=true'},
     'eg': {name: 'Enterprise; Guest Registry', alt: 'Enterprise; Guest Registry', wayfinding: 'wayfinding/EntGst.png?raw=true'},
-    'ev': 'Enterprise; Virtual Organization',
-    'g': 'Guest Registry',
-    'gv': 'Guest Registry, Virtual Organization',
-    'v': 'Virtual Organization',
-    'a': {name:'ALL use cases', alt: 'ALL use cases', wayfinding: 'wayfinding/Enterprise.png?raw=true'}
+    'ev': {name: 'Enterprise; Virtual Organization', alt: 'Enterprise; Virtual Organization', wayfinding: 'wayfinding/EntVo.png?raw=true'},
+    'g': {name: 'Guest Registry', alt: 'Guest Registry', wayfinding: 'wayfinding/Guests.png?raw=true'},
+    'gv': {name: 'Guest Registry, Virtual Organization', alt: 'Guest Registry, Virtual Organization', wayfinding
+    'v': {name: 'Virtual Organization', alt: 'Virtual Organization', wayfinding: 'wayfinding/VO.png?raw=true'},
+    'a': {name:'ALL use cases', alt: 'ALL use cases', wayfinding: 'wayfinding/BLANK.png?raw=true'}
+    'b': {name:'', alt: '', wayfinding: 'wayfinding/BLANK.png?raw=true'}
 };
