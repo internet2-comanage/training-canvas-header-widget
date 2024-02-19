@@ -60,8 +60,8 @@ var usecaseValues = {
     },
     'a': {
         name: 'ALL use cases', 
-        alt: 'ALL use cases', 
-        wayfinding: 'wayfinding/BLANK.png?raw=true'},
+        alt: 'Enterprise; Guest Registry; Virtual Organization', 
+        wayfinding: 'wayfinding/ALLuses.png?raw=true'},
     'b': {
         name: ' ', 
         alt: ' ', 
