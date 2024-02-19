@@ -23,7 +23,7 @@ var topicValues = {
 var typeValues = {
     'module': {name: 'module', alt: 'Pre-work/learning module', wayfinding: 'wayfinding/MODULE.png?raw=true', wayfindingWt: 'wayfinding-white/MODULE.png?raw=true'},
     'exercise': {name: 'exercise',alt: 'Hands-on Exercise', wayfinding: 'wayfinding/WORKBOOK.png?raw=true', wayfindingWt: 'wayfinding-white/WORKBOOK.png?raw=true'},
-    'overview': {name: 'overview', alt: "OVERVIEW", wayfinding: 'wayfinding/MODULE.png?raw=true', wayfindingWt: 'wayfinding-white/MODULE.png?raw=true'},
+    'overview': {name: 'overview', alt: "OVERVIEW", wayfinding: 'wayfinding/OVERVIEW.png?raw=true', wayfindingWt: 'wayfinding-white/OVERVIEW.png?raw=true'},
 };
 
 // The use case for the hands-on exercises
@@ -32,8 +32,8 @@ var usecaseValues = {
     'eg': {name: 'Enterprise; Guest Registry', alt: 'Enterprise; Guest Registry', wayfinding: 'wayfinding/EntGst.png?raw=true'},
     'ev': {name: 'Enterprise; Virtual Organization', alt: 'Enterprise; Virtual Organization', wayfinding: 'wayfinding/EntVo.png?raw=true'},
     'g': {name: 'Guest Registry', alt: 'Guest Registry', wayfinding: 'wayfinding/Guests.png?raw=true'},
-    'gv': {name: 'Guest Registry, Virtual Organization', alt: 'Guest Registry, Virtual Organization', wayfinding
+    'gv': {name: 'Guest Registry, Virtual Organization', alt: 'Guest Registry, Virtual Organization', wayfinding: 'wayfinding/GstVo.png?raw=true'},
     'v': {name: 'Virtual Organization', alt: 'Virtual Organization', wayfinding: 'wayfinding/VO.png?raw=true'},
-    'a': {name:'ALL use cases', alt: 'ALL use cases', wayfinding: 'wayfinding/BLANK.png?raw=true'}
-    'b': {name:'', alt: '', wayfinding: 'wayfinding/BLANK.png?raw=true'}
+    'a': {name: 'ALL use cases', alt: 'ALL use cases', wayfinding: 'wayfinding/BLANK.png?raw=true'}
+    'b': {name: ' ', alt: ' ', wayfinding: 'wayfinding/BLANK.png?raw=true'}
 };
