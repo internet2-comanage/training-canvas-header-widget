@@ -36,4 +36,5 @@ var pageValue = {
   'r6.0': {course: 'registry', topic: 'r-6prov', type: 'module', usecase: 'a', title: '6. Provisioning'},
   'r7..offbd': {course: 'registry', topic: 'r-7offbd', type: 'overview', usecase: 'a', title: 'TOPIC: 7 | OFBOARDING'},
   'r7.0': {course: 'registry', topic: 'r-7offbd', type: 'module', usecase: 'a', title: '6. Offboarding Policies'},
+  'r2e.0': {course: 'registry', topic: 'r-2people', type: 'workbook', usecase: 'a', title: '2 | PEOPLE: Connect a Source / System of Record (SoR)'},
 }
