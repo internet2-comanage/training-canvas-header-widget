@@ -15,7 +15,6 @@ var topicValues = {
     'r-5enroll': {name: '5 | ', wayfinding: 'wayfinding/5-Enrollment.png?raw=true', wayfindingWt: 'wayfinding-white/5-Enrollment.png?raw=true', moduleURL: '/pages/320-dot-0-modeling-organizations', exerciseURL: ''},
     'r-6prov': {name: '6 | ', wayfinding: 'wayfinding/6-Provisioners.png?raw=true', wayfindingWt: 'wayfinding-white/6-Provisioners.png?raw=true', moduleURL: '/pages/320-dot-0-modeling-organizations', exerciseURL: ''},
     'r-7offbd': {name: '7 | ', wayfinding: 'wayfinding/7-Offboarding.png?raw=true', wayfindingWt: 'wayfinding-white/7-Offboarding.png?raw=true', moduleURL: '/pages/320-dot-0-modeling-organizations', exerciseURL: ''},
-    'r-nickname': {name: '', moduleURL: '', exerciseURL: ''},
     // Add more mappings as needed for topic
 };
 
@@ -31,40 +30,48 @@ var usecaseValues = {
     'e': {
         name: 'Enterprise', 
         alt: 'Enterprise use case', 
-        wayfinding: 'wayfinding/Enterprise.png?raw=true'
+        wayfinding: 'wayfinding/Enterprise.png?raw=true',
+        wayfindingWt: 'wayfinding-white/Enterprise.png?raw=true'
     },
     'eg': {
         name: 'Enterprise; Guest Registry', 
         alt: 'Enterprise; Guest Registry', 
-        wayfinding: 'wayfinding/EntGst.png?raw=true'
+        wayfinding: 'wayfinding/EntGst.png?raw=true',
+        wayfindingWt: 'wayfinding-white/EntGst.png?raw=true'
     },
     'ev': {
         name: 'Enterprise; Virtual Organization', 
         alt: 'Enterprise; Virtual Organization', 
-        wayfinding: 'wayfinding/EntVo.png?raw=true'
+        wayfinding: 'wayfinding/EntVo.png?raw=true',
+        wayfindingWt: 'wayfinding-white/EntVo.png?raw=true'
     },
     'g': {
         name: 'Guest Registry', 
         alt: 'Guest Registry', 
-        wayfinding: 'wayfinding/Guests.png?raw=true'
+        wayfinding: 'wayfinding/Guests.png?raw=true',
+        wayfindingWt: 'wayfinding-white/Guests.png?raw=true'
     },
     'gv': {
         name: 'Guest Registry, Virtual Organization', 
         alt: 'Guest Registry, Virtual Organization', 
-        wayfinding: 'wayfinding/GstVo.png?raw=true'
+        wayfinding: 'wayfinding/GstVo.png?raw=true',
+        wayfindingWt: 'wayfinding-white/GstVo.png?raw=true'
     },
     'v': {
         name: 'Virtual Organization', 
         alt: 'Virtual Organization', 
-        wayfinding: 'wayfinding/VO.png?raw=true'
+        wayfinding: 'wayfinding/VO.png?raw=true',
+        wayfindingWt: 'wayfinding-white/VO.png?raw=true'
     },
     'a': {
         name: 'ALL use cases', 
         alt: 'Enterprise; Guest Registry; Virtual Organization', 
         wayfinding: 'wayfinding/ALLuses.png?raw=true'},
+        wayfindingWt: 'wayfinding-white/ALLuses.png?raw=true'
     'b': {
         name: ' ', 
         alt: ' ', 
-        wayfinding: 'wayfinding/BLANK.png?raw=true'
+        wayfinding: 'wayfinding/BLANK.png?raw=true',
+        wayfindingWt: 'wayfinding-white/BLANK.png?raw=true'
     }
 };
