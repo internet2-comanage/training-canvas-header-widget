@@ -21,7 +21,7 @@
       <div class="cvt-module-banner__top">
         <div class="hwid-container">
             <div class="hwid-title-column">
-                <img id='topic'></img> ***<i class="fa-solid fa-chevron-right"></i> <img style=inline id='type'></img>
+                <img id='topic'></img> <img src="wayfinding/chevron-right.png?raw=true", alt="***", height="20"> <img style=inline id='type'></img>
             </div>
             <!--<div class="hwid-wayfinding-col">
                 <a id="courseHome"></a> | <a id="moduleHome"></a> | <a id="exerciseHome"></a>
@@ -43,3 +43,8 @@
 
 </body>
 </html>
+
+
+        document.getElementById('usecase').src = usecase['wayfinding']
+        document.getElementById('usecase').alt = usecase['alt'];
+        document.getElementById('usecase').height = "20";
