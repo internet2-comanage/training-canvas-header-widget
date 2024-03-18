@@ -68,6 +68,7 @@ var usecaseValues = {
         alt: 'Enterprise; Guest Registry; Virtual Organization', 
         wayfinding: 'wayfinding/ALLuses.png?raw=true'},
         wayfindingWt: 'wayfinding-white/ALLuses.png?raw=true'
+    },
     'b': {
         name: ' ', 
         alt: ' ', 
