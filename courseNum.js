@@ -8,7 +8,7 @@ var courseValues = {
   'registry': {name: 'HOME', path: '/courses/77'},
   'match': {name: 'HOME', path: '/courses/96'}, 
 
-  // 2024-03March courses
+  // 2025-06June courses
   //'registry' : '/course/247', 
   //'match' : '/courses/250'.
 
