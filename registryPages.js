@@ -15,6 +15,7 @@ var topicValues = {
     'r-5enroll': {name: '5 | ', wayfinding: 'wayfinding/5-Enrollment.png?raw=true', wayfindingWt: 'wayfinding-white/5-Enrollment.png?raw=true', moduleURL: '/pages/320-dot-0-modeling-organizations', exerciseURL: ''},
     'r-6prov': {name: '6 | ', wayfinding: 'wayfinding/6-Provisioners.png?raw=true', wayfindingWt: 'wayfinding-white/6-Provisioners.png?raw=true', moduleURL: '/pages/320-dot-0-modeling-organizations', exerciseURL: ''},
     'r-7offbd': {name: '7 | ', wayfinding: 'wayfinding/7-Offboarding.png?raw=true', wayfindingWt: 'wayfinding-white/7-Offboarding.png?raw=true', moduleURL: '/pages/320-dot-0-modeling-organizations', exerciseURL: ''},
+    'r-reference': {name: '8 | ', wayfinding: 'wayfinding/8-Reference.png?raw=true', wayfindingWt: 'wayfinding-white/8-Reference.png?raw=true', moduleURL: '', exerciseURL: '/pages/8-reference'},
     // Add more mappings as needed for topic
 };
 
