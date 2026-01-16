@@ -18,7 +18,7 @@ var pageValue = {
   'r1.2.1': {course: 'registry', topic: 'r-1start', type: 'exercise', day: 'prework', usecase: 'a', title: '1.2.1 Installation Prep'},
   'r1.2.2': {course: 'registry', topic: 'r-1start', type: 'exercise', day: 'prework', usecase: 'a', title: '1.2.2 Registry Variables'},
   'r1.2.3': {course: 'registry', topic: 'r-1start', type: 'exercise', day: 'prework', usecase: 'a', title: '1.2.3 Deploy COmanage'},
-  'r1.2.4': {course: 'registry', topic: 'r-1start', type: 'exercise', day: 'prework', usecase: 'a', title: '1 | GETTING STARTED: First Sign In'},
+  'r1.2.4': {course: 'registry', topic: 'r-1start', type: 'exercise', day: 'prework', usecase: 'a', title: '1.2.4 First Sign In'},
   'r1e.1': {course: 'registry', topic: 'r-1start', type: 'exercise', day: 'day1', usecase: 'a', title: '1 | GETTING STARTED: Create your first CO'},
   'r2..people': {course: 'registry', topic: 'r-2people', type: 'overview', day: 'prework', usecase: 'b', title: 'TOPIC: 2 | PEOPLE'},
   'r2.0': {course: 'registry', topic: 'r-2people', type: 'module', day: 'prework', usecase: 'b', title: '2. Modeling People in COmanage'},
